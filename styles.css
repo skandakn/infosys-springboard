@@ -448,8 +448,8 @@ body {
 ================================ */
 .hero-banner {
   position: relative;
-  min-height: 224px;
-  padding: 28px 16px 22px;
+  min-height: 256px;
+  padding: 28px 16px 24px;
   background: #2f333a;
   color: #ffffff;
   overflow: hidden;
@@ -462,15 +462,11 @@ body {
   position: absolute;
   inset: 0;
   background-image:
-    radial-gradient(circle at 84% 38%, rgba(255, 255, 255, 0.14) 0%, rgba(255, 255, 255, 0) 38%),
-    linear-gradient(125deg, rgba(24, 27, 32, 0.92) 0%, rgba(44, 49, 58, 0.78) 52%, rgba(28, 32, 38, 0.9) 100%),
-    repeating-linear-gradient(
-      0deg,
-      rgba(255, 255, 255, 0.03) 0px,
-      rgba(255, 255, 255, 0.03) 2px,
-      transparent 2px,
-      transparent 16px
-    );
+    linear-gradient(180deg, rgba(16, 18, 22, 0.56) 0%, rgba(16, 18, 22, 0.42) 55%, rgba(16, 18, 22, 0.62) 100%),
+    url('assets/hero-banner.jpg');
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
   pointer-events: none;
 }
 
@@ -503,12 +499,14 @@ body {
   line-height: 1.28;
   margin-bottom: 10px;
   letter-spacing: -0.1px;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.65);
 }
 
 .course-desc {
   font-size: 14px;
   line-height: 1.46;
-  color: rgba(255, 255, 255, 0.93);
+  color: rgba(255, 255, 255, 0.95);
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.65);
 }
 
 .more-link {
@@ -566,6 +564,23 @@ body {
   gap: 8px;
 }
 
+.learning-progress-bar {
+  margin-left: 8px;
+  flex: 0 1 112px;
+  min-width: 72px;
+  height: 12px;
+  border-radius: 999px;
+  background: #e9d5f5;
+  overflow: hidden;
+}
+
+.learning-progress-fill {
+  height: 100%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #8e24aa 0%, #ab2cb8 100%);
+  transition: width 0.3s ease;
+}
+
 .section-heading-sm {
   font-size: 17px;
   font-weight: 700;
@@ -575,6 +590,7 @@ body {
 .info-circle-btn {
   width: 18px;
   height: 18px;
+  flex-shrink: 0;
   border-radius: 50%;
   border: 1.5px solid #4b5563;
   background: #ffffff;
