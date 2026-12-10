@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#07133a" />
+  <title>Branding | Course Portal</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="app-shell" class="app-shell">
+
+    <!-- Phase 1: Initial Skeleton Screen (00:03 - 00:04) -->
+    <div id="skeleton-screen" class="skeleton-screen" aria-hidden="true">
+      <div class="skel-topbar">
+        <div class="skel-topbar-left">
+          <div class="skel-circle"></div>
+          <div class="skel-pill"></div>
+        </div>
+        <div class="skel-topbar-right">
+          <div class="skel-circle"></div>
+          <div class="skel-circle"></div>
+        </div>
+      </div>
+      <div class="skel-body"></div>
+      <div class="skel-bottombar">
+        <div class="skel-dot"></div>
+        <div class="skel-dot"></div>
+        <div class="skel-dot"></div>
+        <div class="skel-dot"></div>
+        <div class="skel-dot"></div>
+      </div>
+    </div>
+
+    <!-- Phase 2: Navigation Shell Reveal (00:05) -->
+    <div id="nav-reveal-screen" class="nav-reveal-screen hidden" aria-hidden="true">
+      <div class="reveal-header">
+        <span class="icon-btn back-arrow-blue" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="19" y1="12" x2="5" y2="12"></line>
+            <polyline points="12 19 5 12 12 5"></polyline>
+          </svg>
+        </span>
+        <div class="brand-lockup faded">
+          <span class="brand-main">Branding</span>
+          <span class="brand-sub">LEARNING</span>
+        </div>
+      </div>
+      <div class="reveal-canvas"></div>
+    </div>
+
+    <!-- Phase 3: Assistant Splash Transition (00:06) -->
+    <div id="assistant-splash" class="assistant-splash hidden" aria-hidden="true">
+      <div class="splash-header">
+        <div class="brand-lockup faded">
+          <span class="brand-main">Branding</span>
+          <span class="brand-sub">LEARNING</span>
+        </div>
+        <div class="splash-actions">
+          <span class="splash-circle-btn">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="15 3 21 3 21 9"></polyline>
+              <polyline points="9 21 3 21 3 15"></polyline>
+              <line x1="21" y1="3" x2="14" y2="10"></line>
+              <line x1="3" y1="21" x2="10" y2="14"></line>
+            </svg>
+          </span>
+          <span class="splash-circle-btn">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="3"></circle>
+              <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"></path>
+            </svg>
+          </span>
+        </div>
+      </div>
+
+      <div class="splash-mascot-wrap">
+        <!-- Original vector robot mascot -->
+        <svg class="splash-robot-svg" viewBox="0 0 260 320" aria-label="Digital Assistant Mascot">
+          <defs>
+            <linearGradient id="botBodyGrad" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#ffffff" />
+              <stop offset="65%" stop-color="#e9eff5" />
+              <stop offset="100%" stop-color="#cfd8e3" />
+            </linearGradient>
+            <linearGradient id="botCollarGrad" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#7fd6f5" />
+              <stop offset="100%" stop-color="#3da7d8" />
+            </linearGradient>
+            <linearGradient id="visorGrad" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#1e242b" />
+              <stop offset="100%" stop-color="#2c333c" />
+            </linearGradient>
+            <radialGradient id="eyeGlow" cx="50%" cy="50%" r="60%">
+              <stop offset="0%" stop-color="#e6ffff" />
+              <stop offset="100%" stop-color="#96f2ff" />
+            </radialGradient>
+          </defs>
+          <!-- Antenna / Top Accent -->
+          <rect x="78" y="8" width="104" height="14" rx="7" fill="#41bfe8" />
+          <!-- Side Ears -->
+          <rect x="6" y="86" width="22" height="58" rx="10" fill="#7c8794" />
+          <rect x="232" y="86" width="22" height="58" rx="10" fill="#7c8794" />
+          <!-- Head -->
+          <rect x="20" y="20" width="220" height="170" rx="64" fill="url(#botBodyGrad)" stroke="#d7e0ea" stroke-width="2" />
+          <!-- Visor -->
+          <rect x="36" y="42" width="188" height="122" rx="34" fill="url(#visorGrad)" />
+          <!-- Eyes -->
+          <rect x="72" y="82" width="38" height="40" rx="12" fill="url(#eyeGlow)" />
+          <rect x="150" y="82" width="38" height="40" rx="12" fill="url(#eyeGlow)" />
+          <!-- Neck -->
+          <rect x="108" y="186" width="44" height="24" rx="8" fill="#a8b4c2" />
+          <!-- Shoulders / Torso -->
+          <path d="M22 280 C22 222, 65 204, 130 204 C195 204, 238 222, 238 280 L238 318 L22 318 Z" fill="url(#botCollarGrad)" />
+          <path d="M52 292 C52 246, 82 228, 130 228 C178 228, 208 246, 208 292 L208 318 L52 318 Z" fill="url(#botBodyGrad)" />
+          <!-- Chest Core -->
+          <circle cx="130" cy="252" r="24" fill="#89e3ff" opacity="0.45" />
+          <circle cx="130" cy="252" r="16" fill="#d9f9ff" />
+        </svg>
+
+        <div class="splash-skel-toast"></div>
+        <div class="splash-skel-dots">
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Phase 4: Pre-Hydrate Transition Toast (00:07 - 00:08) -->
+    <div id="prehydrate-overlay" class="prehydrate-overlay hidden" aria-hidden="true">
+      <div class="prehydrate-header">
+        <div class="brand-lockup faded">
+          <span class="brand-main">Branding</span>
+          <span class="brand-sub">LEARNING</span>
+        </div>
+      </div>
+      <div class="prehydrate-dots">
+        <span class="pulse-dot"></span>
+        <span class="pulse-dot delay"></span>
+      </div>
+      <div class="prehydrate-toast">
+        Welcome aboard! How can I help you out?
+      </div>
+    </div>
+
+    <!-- Main App Content (Course Page) -->
+    <div id="main-content" class="main-content hidden">
+      <!-- Top App Bar -->
+      <header class="app-header">
+        <div class="header-left">
+          <button id="btn-back" class="icon-btn" type="button" aria-label="Replay intro flow" title="Replay transition">
+            <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="19" y1="12" x2="5" y2="12"></line>
+              <polyline points="12 19 5 12 12 5"></polyline>
+            </svg>
+          </button>
+          <button id="btn-menu" class="icon-btn" type="button" aria-label="Menu">
+            <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="3" y1="6" x2="21" y2="6"></line>
+              <line x1="3" y1="12" x2="21" y2="12"></line>
+              <line x1="3" y1="18" x2="21" y2="18"></line>
+            </svg>
+          </button>
+          <div class="brand-lockup" aria-label="Branding">
+            <span class="brand-main">Branding</span>
+            <span class="brand-sub">LEARNING</span>
+          </div>
+        </div>
+
+        <div class="header-right">
+          <button id="btn-search" class="icon-btn" type="button" aria-label="Search">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="11" cy="11" r="7"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+          </button>
+          <button id="btn-notifications" class="icon-btn notif-btn" type="button" aria-label="Notifications">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"></path>
+              <path d="M13.73 21a2 2 0 0 1-3.46 0"></path>
+            </svg>
+            <span class="notif-badge">4</span>
+          </button>
+          <button id="btn-profile" class="avatar-btn" type="button" aria-label="Learner profile">
+            S
+          </button>
+        </div>
+      </header>
+
+      <!-- Collapsible Search Bar -->
+      <div id="search-drawer" class="search-drawer hidden">
+        <input id="search-input" type="search" placeholder="Search courses, channels, blogs..." aria-label="Search courses" />
+        <button id="btn-search-close" type="button" class="search-close-btn">Cancel</button>
+      </div>
+
+      <!-- Course Hero Banner -->
+      <section class="hero-banner">
+        <div class="hero-bg-art" aria-hidden="true"></div>
+        <button id="btn-hero-more" class="hero-menu-btn" type="button" aria-label="Course options">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+            <circle cx="12" cy="5" r="1.8"></circle>
+            <circle cx="12" cy="12" r="1.8"></circle>
+            <circle cx="12" cy="19" r="1.8"></circle>
+          </svg>
+        </button>
+
+        <div class="hero-content">
+          <h1 class="course-title">Git &amp; GitHub: Working with Git Repositories</h1>
+          <p id="course-desc" class="course-desc">
+            <span id="course-desc-text">This 14-video lab course is the second in a 3-course series on learning how to use Git and GitHub. In this hands-on course on Git, participants will solidify their u</span><span id="course-desc-ellipsis">...</span><span id="course-desc-extra" class="hidden">nderstanding of repository initialization, branching workflows, conflict resolution, and remote collaboration practices.</span>
+            <button id="btn-toggle-desc" class="more-link" type="button">More</button>
+          </p>
+        </div>
+      </section>
+
+      <!-- Primary Action Section -->
+      <section class="cta-section">
+        <button id="btn-start-course" class="btn-start" type="button">Start</button>
+      </section>
+
+      <!-- Learning Progress Card -->
+      <section class="progress-section">
+        <div class="progress-card">
+          <div class="progress-header">
+            <h2 class="section-heading-sm">Learning Progress</h2>
+            <button id="btn-progress-info" class="info-circle-btn" type="button" aria-label="Learning progress info">?</button>
+          </div>
+
+          <div id="progress-tooltip" class="progress-tooltip hidden">
+            Completion status and certificates are updated automatically once all required course modules are finished.
+          </div>
+
+          <p class="status-row">
+            <span class="status-label">Status:</span>
+            <span class="status-value">Completed</span>
+          </p>
+          <p class="status-subtext">Your progress was automatically captured from its source.</p>
+
+          <hr class="card-divider" />
+
+          <div class="certificate-row">
+            <div class="cert-label-group">
+              <svg class="cert-icon" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="4" width="18" height="14" rx="2"></rect>
+                <line x1="7" y1="9" x2="17" y2="9"></line>
+                <line x1="7" y1="13" x2="12" y2="13"></line>
+                <circle cx="16.5" cy="14.5" r="2.5" fill="#fff"></circle>
+                <path d="M15.5 16.8L15 21l1.5-1 1.5 1-.5-4.2"></path>
+              </svg>
+              <span class="cert-title">Completion Certificate</span>
+            </div>
+            <div class="cert-actions">
+              <button id="btn-view-cert" class="cert-action-btn" type="button" aria-label="View completion certificate" title="View certificate">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+                  <circle cx="12" cy="12" r="3"></circle>
+                </svg>
+              </button>
+              <button id="btn-download-cert" class="cert-action-btn" type="button" aria-label="Download completion certificate" title="Download certificate">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M19.35 10.04A7 7 0 0 0 5.6 8.3a5 5 0 0 0 .4 9.7h13a4 4 0 0 0 .35-7.96z"></path>
+                  <polyline points="9.5 13.5 12 16 14.5 13.5"></polyline>
+                  <line x1="12" y1="9.5" x2="12" y2="16"></line>
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Authors / Creators -->
+      <section class="meta-section">
+        <h2 class="section-heading">Authors/Creators</h2>
+        <div class="author-row">
+          <span class="author-badge">BS</span>
+          <span class="author-name">Branding Support</span>
+        </div>
+        <button id="btn-curators" class="curators-toggle" type="button" aria-expanded="false">
+          <svg class="chevron-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="6 9 12 15 18 9"></polyline>
+          </svg>
+          <span>Show Curators/Contacts</span>
+        </button>
+        <div id="curators-panel" class="curators-panel hidden">
+          <div class="curator-item">
+            <span class="author-badge small">CL</span>
+            <div>
+              <div class="curator-name">Curriculum Lead</div>
+              <div class="curator-role">Branding Learning Support</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- At a glance -->
+      <section class="meta-section at-glance-section">
+        <h2 class="section-heading">At a glance</h2>
+        <div class="glance-item">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#374151" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="4" y="3" width="16" height="18" rx="2"></rect>
+            <line x1="8" y1="8" x2="16" y2="8"></line>
+            <line x1="8" y1="12" x2="16" y2="12"></line>
+            <line x1="8" y1="16" x2="12" y2="16"></line>
+          </svg>
+          <span>Course</span>
+        </div>
+      </section>
+    </div>
+
+    <!-- Fixed Bottom Navigation Bar (visible from Phase 2 onwards) -->
+    <nav id="bottom-nav" class="bottom-nav hidden" aria-label="Primary navigation">
+      <button class="nav-item active" type="button" data-tab="Home">
+        <svg viewBox="0 0 24 24" width="21" height="21" fill="currentColor" aria-hidden="true">
+          <path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"></path>
+        </svg>
+        <span>Home</span>
+      </button>
+      <button class="nav-item" type="button" data-tab="Channels">
+        <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="9"></circle>
+          <polygon points="10 8.5 16 12 10 15.5 10 8.5" fill="currentColor"></polygon>
+        </svg>
+        <span>Channels</span>
+      </button>
+      <button class="nav-item" type="button" data-tab="Quiz Games">
+        <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <rect x="3" y="5" width="18" height="14" rx="2"></rect>
+          <line x1="3" y1="10" x2="21" y2="10"></line>
+          <line x1="7" y1="15" x2="13" y2="15"></line>
+        </svg>
+        <span>Quiz Games</span>
+      </button>
+      <button class="nav-item" type="button" data-tab="Blogs">
+        <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <rect x="4" y="3" width="16" height="18" rx="2"></rect>
+          <line x1="8" y1="8" x2="16" y2="8"></line>
+          <line x1="8" y1="12" x2="16" y2="12"></line>
+          <line x1="8" y1="16" x2="13" y2="16"></line>
+        </svg>
+        <span>Blogs</span>
+      </button>
+      <button class="nav-item" type="button" data-tab="More">
+        <svg viewBox="0 0 24 24" width="21" height="21" fill="currentColor" aria-hidden="true">
+          <circle cx="6" cy="12" r="1.8"></circle>
+          <circle cx="12" cy="12" r="1.8"></circle>
+          <circle cx="18" cy="12" r="1.8"></circle>
+        </svg>
+        <span>More</span>
+      </button>
+    </nav>
+
+    <!-- Floating Digital Assistant Button -->
+    <button id="assistant-fab" class="assistant-fab hidden" type="button" aria-label="Open Digital Assistant">
+      <svg viewBox="0 0 64 64" width="44" height="44" aria-hidden="true">
+        <circle cx="32" cy="32" r="30" fill="#1976d2" />
+        <rect x="16" y="16" width="32" height="24" rx="10" fill="#ffffff" />
+        <rect x="20" y="21" width="24" height="14" rx="5" fill="#1f2937" />
+        <rect x="25" y="25" width="4.5" height="5.5" rx="1.5" fill="#8df0ff" />
+        <rect x="34.5" y="25" width="4.5" height="5.5" rx="1.5" fill="#8df0ff" />
+        <path d="M18 52c0-7 6-11 14-11s14 4 14 11" fill="#ffffff" />
+        <circle cx="32" cy="48" r="3" fill="#41bfe8" />
+      </svg>
+    </button>
+
+    <!-- Digital Assistant Chat Popup (00:09) -->
+    <aside id="assistant-popup" class="assistant-popup hidden" role="dialog" aria-label="Digital Assistant">
+      <div class="assistant-popup-header">
+        <button id="btn-chat-min" class="chat-ctrl-btn" type="button" aria-label="Minimize assistant">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="5" y1="12" x2="19" y2="12"></line>
+          </svg>
+        </button>
+        <button id="btn-chat-expand" class="chat-ctrl-btn" type="button" aria-label="Toggle expand assistant">
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="15 3 21 3 21 9"></polyline>
+            <polyline points="9 21 3 21 3 15"></polyline>
+            <line x1="21" y1="3" x2="14" y2="10"></line>
+            <line x1="3" y1="21" x2="10" y2="14"></line>
+          </svg>
+        </button>
+        <button id="btn-chat-settings" class="chat-ctrl-btn" type="button" aria-label="Assistant info">
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="3"></circle>
+            <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"></path>
+          </svg>
+        </button>
+        <button id="btn-chat-close" class="chat-ctrl-btn" type="button" aria-label="Close assistant">
+          <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+
+      <div class="assistant-disclaimer">
+        Digital Assistant strives for accuracy but is still learning, so please use discretion with its responses. Avoid entering personal information unrelated to business purposes. To discuss new topics, start a new conversation for best results.
+      </div>
+
+      <div id="assistant-messages" class="assistant-messages">
+        <div class="bot-bubble">
+          Welcome aboard! How can I help you out?
+        </div>
+      </div>
+
+      <form id="assistant-form" class="assistant-input-row">
+        <input id="assistant-input" type="text" placeholder="Ask Assistant" autocomplete="off" />
+        <button class="send-btn" type="submit" aria-label="Send message">
+          <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="22" y1="2" x2="11" y2="13"></line>
+            <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+          </svg>
+        </button>
+        <button id="btn-chat-reset" class="reset-btn" type="button" aria-label="Reset conversation">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="23 4 23 10 17 10"></polyline>
+            <path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"></path>
+          </svg>
+        </button>
+      </form>
+
+      <div class="assistant-mini-badge" aria-hidden="true">
+        <svg viewBox="0 0 48 48" width="38" height="38">
+          <circle cx="24" cy="24" r="22" fill="#1976d2" />
+          <rect x="12" y="13" width="24" height="17" rx="7" fill="#ffffff" />
+          <rect x="15" y="16" width="18" height="10" rx="4" fill="#1f2937" />
+          <rect x="18.5" y="19" width="3.5" height="4" rx="1" fill="#8df0ff" />
+          <rect x="26" y="19" width="3.5" height="4" rx="1" fill="#8df0ff" />
+          <path d="M13 40c0-5 5-8 11-8s11 3 11 8" fill="#ffffff" />
+        </svg>
+      </div>
+    </aside>
+
+    <!-- Download Confirmation Dialog (00:13) -->
+    <div id="download-modal" class="dialog-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="download-dialog-title">
+      <div class="download-dialog">
+        <h3 id="download-dialog-title" class="download-dialog-title">Download file again?</h3>
+        <p class="download-dialog-body">
+          Do you want to download <button id="btn-dl-filename" class="dl-file-link" type="button">certificate-demo-01.pdf (220.14 KB)</button> again?
+        </p>
+        <div class="download-dialog-actions">
+          <button id="btn-dl-cancel" class="dl-action-btn" type="button">Cancel</button>
+          <button id="btn-dl-confirm" class="dl-action-btn" type="button">Download again</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Certificate PDF Viewer Modal (00:14 - 00:17) -->
+    <div id="cert-modal" class="cert-modal-backdrop hidden" role="dialog" aria-modal="true" aria-label="Completion Certificate Preview">
+      <div class="cert-modal-container">
+        <button id="btn-cert-close" class="cert-close-btn" type="button" aria-label="Close certificate preview">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+
+        <div class="pdf-viewer-box">
+          <!-- PDF Toolbar -->
+          <div class="pdf-toolbar">
+            <div class="pdf-toolbar-left">
+              <button id="btn-pdf-sidebar" class="pdf-tool-btn" type="button" aria-label="Toggle document outline">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.9">
+                  <rect x="3" y="4" width="18" height="16" rx="1.5"></rect>
+                  <line x1="9" y1="4" x2="9" y2="20"></line>
+                </svg>
+              </button>
+              <button id="btn-pdf-search" class="pdf-tool-btn" type="button" aria-label="Find in document">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.9">
+                  <circle cx="11" cy="11" r="6.5"></circle>
+                  <line x1="20" y1="20" x2="15.8" y2="15.8"></line>
+                </svg>
+              </button>
+              <div class="pdf-page-counter">
+                <span class="page-input-box">1</span>
+                <span>of 1</span>
+              </div>
+            </div>
+            <div class="pdf-toolbar-right">
+              <button id="btn-zoom-out" class="pdf-tool-btn" type="button" aria-label="Zoom out">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                </svg>
+              </button>
+              <button id="btn-zoom-in" class="pdf-tool-btn" type="button" aria-label="Zoom in">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2">
+                  <line x1="12" y1="5" x2="12" y2="19"></line>
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                </svg>
+              </button>
+            </div>
+          </div>
+
+          <!-- PDF Viewport -->
+          <div id="pdf-viewport" class="pdf-viewport">
+            <!-- Loading State (00:15) -->
+            <div id="pdf-loading-state" class="pdf-loading-state">
+              <div class="pdf-blank-page">
+                <div class="pdf-spinner"></div>
+              </div>
+              <div class="pdf-progress-bar"></div>
+            </div>
+
+            <!-- Rendered Sample Certificate (00:16 - 00:17) -->
+            <div id="pdf-page-wrap" class="pdf-page-wrap hidden">
+              <div id="certificate-sheet" class="certificate-sheet">
+                <div class="cert-brand-top">
+                  <div class="cert-brand-name">Branding<sup>&reg;</sup></div>
+                  <div class="cert-brand-tag">Learning Platform</div>
+                </div>
+
+                <div class="cert-banner-row">
+                  <div class="cert-stripes" aria-hidden="true"></div>
+                  <div class="cert-banner-title">COURSE COMPLETION CERTIFICATE</div>
+                  <div class="cert-stripes" aria-hidden="true"></div>
+                </div>
+
+                <div class="cert-body">
+                  <div class="cert-line-sm">The certificate is awarded to</div>
+                  <div class="cert-recipient">Sample Learner</div>
+                  <div class="cert-line-sm">for successfully completing the course</div>
+                  <div class="cert-course-name">Git &amp; GitHub: Working with Git Repositories</div>
+                  <div class="cert-date">on December 5, 2026</div>
+
+                  <div class="cert-co-brand">
+                    <span class="co-left">Branding</span>
+                    <span class="co-sep">|</span>
+                    <span class="co-right">Learning Portal</span>
+                  </div>
+
+                  <div class="cert-congrats">Congratulations! You make us proud!</div>
+                </div>
+
+                <div class="cert-footer">
+                  <div class="cert-qr-block">
+                    <div id="cert-qr-container" class="cert-qr-box" aria-label="Sample verification QR code"></div>
+                    <div class="cert-issued-meta">
+                      <div>Issued on: Wednesday, December 9, 2026</div>
+                      <div>To verify, scan the QR code at <span class="verify-url">https://example.com/verify</span></div>
+                    </div>
+                  </div>
+
+                  <div class="cert-sign-block">
+                    <svg class="cert-signature-svg" viewBox="0 0 140 42" aria-hidden="true">
+                      <path d="M12 30 C18 12, 24 8, 28 28 C30 22, 36 20, 42 26 C46 29, 52 21, 56 26 C64 25, 70 15, 74 28 C82 28, 86 20, 92 25 C98 29, 108 24, 126 24" fill="none" stroke="#2c4f8c" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                    <div class="sign-name">A. Sharma</div>
+                    <div class="sign-role">Head of Curriculum</div>
+                    <div class="sign-org">Education, Training and Assessment</div>
+                    <div class="sign-org">Branding Learning</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Lightweight Snackbar for Interactive Feedback -->
+    <div id="snackbar" class="snackbar hidden" role="status" aria-live="polite"></div>
+
+    <!-- Slide-over Demo Drawer (Hamburger Menu) -->
+    <div id="menu-drawer" class="menu-backdrop hidden" aria-hidden="true">
+      <div class="menu-panel">
+        <div class="menu-header">
+          <div class="brand-lockup">
+            <span class="brand-main">Branding</span>
+            <span class="brand-sub">LEARNING</span>
+          </div>
+          <button id="btn-menu-close" class="icon-btn" type="button" aria-label="Close menu">&times;</button>
+        </div>
+        <div class="menu-links">
+          <button id="btn-replay-flow" class="menu-link-item" type="button">Replay Opening Sequence</button>
+          <button id="btn-menu-cert" class="menu-link-item" type="button">View Completion Certificate</button>
+          <button id="btn-menu-assistant" class="menu-link-item" type="button">Open Digital Assistant</button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
