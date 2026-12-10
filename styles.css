@@ -1240,15 +1240,10 @@ body {
 
 .certificate-sheet {
   width: 100%;
-  max-width: 356px;
-  aspect-ratio: 1.414 / 1;
+  height: auto;
+  display: block;
   background: #ffffff;
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.16);
-  padding: 10px 12px 8px;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  color: #111827;
 }
 
 .cert-brand-top {

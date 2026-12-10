@@ -50,7 +50,6 @@
     pdfPageWrap: document.getElementById('pdf-page-wrap'),
     btnZoomIn: document.getElementById('btn-zoom-in'),
     btnZoomOut: document.getElementById('btn-zoom-out'),
-    certQrContainer: document.getElementById('cert-qr-container'),
 
     // Assistant controls
     btnChatMin: document.getElementById('btn-chat-min'),
@@ -185,126 +184,15 @@
     els.downloadModal.classList.add('hidden');
   }
 
-  /**
-   * Builds a compact, valid client-side PDF containing sample certificate text
-   * so the "Download again" flow produces a genuine downloadable PDF file.
-   */
-  function generateDemoPdfBlob() {
-    const lines = [
-      'BT',
-      '/F1 20 Tf',
-      '140 720 Td',
-      '(Infosys Springboard - Course Completion Certificate) Tj',
-      '/F1 12 Tf',
-      '0 -40 Td',
-      '(This sample certificate is awarded to: Sample Learner) Tj',
-      '0 -24 Td',
-      '(Course: Git & GitHub: Working with Git Repositories) Tj',
-      '0 -24 Td',
-      '(Completion Date: December 5, 2026) Tj',
-      '0 -24 Td',
-      '(Issued Date: Wednesday, December 9, 2026) Tj',
-      '0 -24 Td',
-      '(Demo Verification URL: https://example.com/verify) Tj',
-      'ET',
-    ].join('\n');
-
-    const objects = [
-      '1 0 obj << /Type /Catalog /Pages 2 0 R >> endobj',
-      '2 0 obj << /Type /Pages /Kids [3 0 R] /Count 1 >> endobj',
-      '3 0 obj << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >> endobj',
-      `4 0 obj << /Length ${lines.length} >> stream\n${lines}\nendstream endobj`,
-      '5 0 obj << /Type /Font /Subtype /Type1 /BaseFont /Helvetica >> endobj',
-    ];
-
-    let pdf = '%PDF-1.4\n';
-    const offsets = [0];
-    for (const obj of objects) {
-      offsets.push(pdf.length);
-      pdf += obj + '\n';
-    }
-    const xrefPos = pdf.length;
-    pdf += `xref\n0 ${objects.length + 1}\n0000000000 65535 f \n`;
-    for (let i = 1; i < offsets.length; i++) {
-      pdf += String(offsets[i]).padStart(10, '0') + ' 00000 n \n';
-    }
-    pdf += `trailer << /Size ${objects.length + 1} /Root 1 0 R >>\nstartxref\n${xrefPos}\n%%EOF`;
-
-    return new Blob([pdf], { type: 'application/pdf' });
-  }
-
   function triggerDemoPdfDownload() {
-    const blob = generateDemoPdfBlob();
-    const url = URL.createObjectURL(blob);
     const link = document.createElement('a');
-    link.href = url;
-    link.download = 'certificate-demo-01.pdf';
+    link.href = 'assets/Certificate_Skanda_KN.pdf';
+    link.download = 'Certificate_Skanda_KN.pdf';
     document.body.appendChild(link);
     link.click();
     link.remove();
-    setTimeout(() => URL.revokeObjectURL(url), 1000);
     closeDownloadModal();
-    showToast('Downloaded certificate-demo-01.pdf');
-  }
-
-  /**
-   * Renders a crisp deterministic matrix QR pattern with standard finder squares
-   * for the sample certificate preview.
-   */
-  function renderSampleQrSvg(seedText) {
-    const size = 29;
-    const grid = Array.from({ length: size }, () => Array(size).fill(false));
-
-    function drawFinder(r0, c0) {
-      for (let r = 0; r < 7; r++) {
-        for (let c = 0; c < 7; c++) {
-          const isBorder = r === 0 || r === 6 || c === 0 || c === 6;
-          const isCenter = r >= 2 && r <= 4 && c >= 2 && c <= 4;
-          grid[r0 + r][c0 + c] = isBorder || isCenter;
-        }
-      }
-    }
-
-    drawFinder(0, 0);
-    drawFinder(0, size - 7);
-    drawFinder(size - 7, 0);
-
-    // Timing patterns
-    for (let i = 8; i < size - 8; i++) {
-      grid[6][i] = i % 2 === 0;
-      grid[i][6] = i % 2 === 0;
-    }
-
-    // Deterministic data modules from seed string
-    let hash = 2166136261;
-    for (let i = 0; i < seedText.length; i++) {
-      hash ^= seedText.charCodeAt(i);
-      hash = Math.imul(hash, 16777619);
-    }
-
-    for (let r = 0; r < size; r++) {
-      for (let c = 0; c < size; c++) {
-        const inFinderZone =
-          (r < 8 && c < 8) ||
-          (r < 8 && c >= size - 8) ||
-          (r >= size - 8 && c < 8);
-        if (inFinderZone || r === 6 || c === 6) continue;
-        hash ^= (r * 31 + c * 17) & 0xff;
-        hash = Math.imul(hash, 16777619);
-        grid[r][c] = (hash >>> 28) % 2 === 0;
-      }
-    }
-
-    let rects = '';
-    for (let r = 0; r < size; r++) {
-      for (let c = 0; c < size; c++) {
-        if (grid[r][c]) {
-          rects += `<rect x="${c}" y="${r}" width="1" height="1" fill="#111827"/>`;
-        }
-      }
-    }
-
-    els.certQrContainer.innerHTML = `<svg viewBox="0 0 ${size} ${size}" width="100%" height="100%" shape-rendering="crispEdges">${rects}</svg>`;
+    showToast('Downloaded Certificate_Skanda_KN.pdf');
   }
 
   function appendChatMessage(text, isUser) {
@@ -458,7 +346,6 @@
   }
 
   function init() {
-    renderSampleQrSvg('https://example.com/verify/demo-cert');
     bindEvents();
     runOpeningSequence();
   }
