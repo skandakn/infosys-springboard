@@ -25,6 +25,7 @@
     searchInput: document.getElementById('search-input'),
     btnNotifications: document.getElementById('btn-notifications'),
     btnProfile: document.getElementById('btn-profile'),
+    profilePage: document.getElementById('profile-page'),
 
     // Course details
     btnToggleDesc: document.getElementById('btn-toggle-desc'),
@@ -293,7 +294,13 @@
     });
 
     // Header actions & drawer
-    els.btnBack.addEventListener('click', runOpeningSequence);
+    els.btnBack.addEventListener('click', () => {
+      if (!els.profilePage.classList.contains('hidden')) {
+        closeProfile();
+      } else {
+        runOpeningSequence();
+      }
+    });
     els.btnSearch.addEventListener('click', () => {
       els.searchDrawer.classList.toggle('hidden');
       if (!els.searchDrawer.classList.contains('hidden')) {
@@ -307,8 +314,11 @@
       showToast('4 notifications: Certificate ready to view');
     });
     els.btnProfile.addEventListener('click', () => {
-      showToast('Signed in as Sample Learner');
+      openProfile();
     });
+    document.getElementById('profile-menu').addEventListener('click', () => showToast('Profile menu'));
+    document.querySelector('.profile-edit').addEventListener('click', () => showToast('Profile editing is unavailable in this demo'));
+    document.querySelector('.profile-camera').addEventListener('click', () => showToast('Profile picture editing is unavailable in this demo'));
 
     els.btnMenu.addEventListener('click', () => {
       els.menuDrawer.classList.remove('hidden');
@@ -343,6 +353,26 @@
         }
       });
     });
+  }
+
+  function openProfile() {
+    els.mainContent.classList.add('profile-open');
+    els.profilePage.classList.remove('hidden');
+    els.searchDrawer.classList.add('hidden');
+    els.bottomNav.classList.add('hidden');
+    els.btnBack.setAttribute('aria-label', 'Back to course');
+    els.btnBack.setAttribute('title', 'Back to course');
+    els.btnProfile.setAttribute('aria-current', 'page');
+    window.scrollTo({ top: 0, behavior: 'instant' });
+  }
+
+  function closeProfile() {
+    els.mainContent.classList.remove('profile-open');
+    els.profilePage.classList.add('hidden');
+    els.bottomNav.classList.remove('hidden');
+    els.btnBack.setAttribute('aria-label', 'Replay intro flow');
+    els.btnBack.setAttribute('title', 'Replay transition');
+    els.btnProfile.removeAttribute('aria-current');
   }
 
   function init() {

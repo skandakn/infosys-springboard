@@ -415,6 +415,202 @@ body {
   margin-right: 2px;
 }
 
+/* Learner profile view */
+.profile-page {
+  position: absolute;
+  z-index: 10;
+  top: 56px;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: calc(100dvh - 56px);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  background: #030024;
+  color: #59e3c4;
+}
+
+.profile-open .app-header {
+  color: #55dfc2;
+  background: #030024;
+  border-bottom-color: #030024;
+}
+
+.profile-open #btn-menu {
+  display: none;
+}
+
+.profile-open .brand-main,
+.profile-open .brand-sub {
+  color: #f7f7fb;
+}
+
+.profile-open .avatar-btn {
+  outline: 2px solid #45dfc1;
+  outline-offset: 2px;
+}
+
+.profile-titlebar {
+  height: 61px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 0 0 0 0;
+}
+
+.profile-menu-btn {
+  width: 30px;
+  height: 40px;
+  border: 0;
+  background: transparent;
+  color: #55dfc2;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+}
+
+.profile-titlebar h1 {
+  font-size: 24px;
+  line-height: 1;
+  font-weight: 500;
+}
+
+.profile-cover {
+  position: relative;
+  height: 151px;
+  margin: 0 0 0 0;
+  color: #08c5a6;
+}
+
+.cover-art {
+  display: block;
+  width: calc(100% - 32px);
+  height: 100%;
+  margin: 0 16px;
+  fill: none;
+  stroke: #08c5a6;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.cover-art text {
+  stroke: none;
+  fill: #08c5a6;
+  font: italic 11px 'Segoe UI', sans-serif;
+  font-weight: 600;
+}
+
+.profile-card {
+  position: relative;
+  min-height: 390px;
+  margin: 19px 5px 0 16px;
+  padding: 139px 0 28px;
+  border-radius: 8px 8px 0 0;
+  background: #f4f4f1;
+  color: #101746;
+}
+
+.profile-portrait {
+  position: absolute;
+  top: -60px;
+  left: 12px;
+  width: 180px;
+  height: 180px;
+  padding: 3px;
+  border-radius: 50%;
+  background: #f4f4f1;
+  box-shadow: 0 0 0 2px #54e2c3;
+}
+
+.profile-portrait svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.profile-camera {
+  position: absolute;
+  top: -54px;
+  left: 151px;
+  width: 27px;
+  height: 27px;
+  border: 0;
+  border-radius: 7px;
+  display: grid;
+  place-items: center;
+  background: #54e2c3;
+  color: #052d39;
+  cursor: pointer;
+}
+
+.profile-edit {
+  position: absolute;
+  top: 119px;
+  right: 20px;
+  border: 0;
+  background: transparent;
+  color: #101746;
+  font-size: 14px;
+  display: flex;
+  gap: 9px;
+  align-items: center;
+  cursor: pointer;
+}
+
+.profile-edit span {
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.profile-card h2 {
+  margin: 0 0 18px;
+  font-size: 32px;
+  line-height: 1.15;
+  font-weight: 700;
+}
+
+.profile-detail {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 13px;
+  padding: 0 12px 0 2px;
+  color: #182044;
+  font-size: 16px;
+  line-height: 1.3;
+}
+
+.profile-detail a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.profile-detail > span:first-child {
+  min-width: 17px;
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.profile-detail.institute {
+  align-items: flex-start;
+  margin-top: 19px;
+  font-size: 16px;
+  line-height: 1.28;
+}
+
+.verified-mark {
+  width: 15px;
+  height: 15px;
+  border-radius: 50%;
+  display: inline-grid;
+  place-items: center;
+  background: #54a754;
+  color: white;
+  font-size: 11px;
+  font-weight: 700;
+}
+
 .search-drawer {
   display: flex;
   align-items: center;

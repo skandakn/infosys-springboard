@@ -193,6 +193,43 @@
         <button id="btn-search-close" type="button" class="search-close-btn">Cancel</button>
       </div>
 
+      <!-- Learner profile opened from the header avatar -->
+      <section id="profile-page" class="profile-page hidden" aria-labelledby="profile-title">
+        <div class="profile-titlebar">
+          <button id="profile-menu" class="profile-menu-btn" type="button" aria-label="Profile menu">
+            <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+          </button>
+          <h1 id="profile-title">Profile</h1>
+        </div>
+        <div class="profile-cover" aria-label="Choose your profile picture or edit the background">
+          <svg class="cover-art" viewBox="0 0 390 180" preserveAspectRatio="none" aria-hidden="true">
+            <path d="M22 0v157q0 4 4 4h337q4 0 4-4V0" />
+            <path d="M80 39c10-16 31-23 53-19 20 4 32 15 35 26 2 10-10 16-31 16-19 0-43-3-54-10-7-5-8-9-3-13Zm123 27c-9 6-8 21 1 24 9 3 18-4 17-16l-1-16c0-14 8-23 23-26-4 15 0 31-10 39-8 7-17 6-23 15-3 5 0 13 7 13m0 0c9 0 10-13 2-14" />
+            <path d="M38 85c7-18 24-26 39-25m-39 25c-8 12-6 26 3 35m0 0-1-12m1 12 9-6" />
+            <circle cx="365" cy="156" r="4"/><path d="M284 10h44m-44 6h35m-35 6h25"/>
+            <text x="40" y="75">choose your</text><text x="41" y="86">profile pic</text><text x="283" y="31">edit</text><text x="277" y="42">background</text><text x="286" y="53">here</text>
+          </svg>
+        </div>
+        <article class="profile-card">
+          <div class="profile-portrait" role="img" aria-label="Profile portrait illustration">
+            <svg viewBox="0 0 160 160" aria-hidden="true">
+              <circle cx="80" cy="80" r="78" fill="#f6f6f3" stroke="#41dfc0" stroke-width="2"/>
+              <path d="M54 121c-5-13-3-24 1-35-8-15-13-31-7-39 7-10 15 20 22 26-3-12-7-28-2-31 8-5 19 28 23 39 4 11 2 17-6 26l-10 12c-5 6-14 9-21 2Z" fill="none" stroke="#16c8a7" stroke-width="3" stroke-linecap="round"/>
+              <path d="M94 49c12 1 17 12 16 23l-1 15 7 8-8 3-2 12-12-2" fill="none" stroke="#16c8a7" stroke-width="3" stroke-linejoin="round"/>
+              <path d="M62 53c4 12 14 26 22 31-4-11-11-25-16-30m18 4c-5 9-13 19-21 26" fill="none" stroke="#16c8a7" stroke-width="2.5" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <button class="profile-camera" type="button" aria-label="Change profile picture">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h3l2-3h6l2 3h3v12H4z"/><circle cx="12" cy="13" r="3"/></svg>
+          </button>
+          <button class="profile-edit" type="button"><span aria-hidden="true">✎</span> Edit Profile</button>
+          <h2>Skanda K N</h2>
+          <p class="profile-detail"><span aria-hidden="true">✉</span><a href="mailto:skandakn13@gmail.com">skandakn13@gmail.com</a></p>
+          <p class="profile-detail"><span aria-hidden="true">☎</span><a href="tel:+918088347176">+91-8088347176</a><span class="verified-mark" aria-label="Verified">✓</span></p>
+          <p class="profile-detail institute"><span aria-hidden="true">▦</span><span>BANGALORE INSTITUTE OF TECHNOLOGY,<br/>BANGALORE</span></p>
+        </article>
+      </section>
+
       <!-- Course Hero Banner -->
       <section class="hero-banner">
         <div class="hero-bg-art" aria-hidden="true"></div>
