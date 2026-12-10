@@ -312,18 +312,20 @@ body {
 }
 
 .brand-main {
-  font-size: 19px;
+  font-size: 17px;
   font-weight: 700;
   color: var(--brand-blue);
-  letter-spacing: -0.4px;
+  letter-spacing: -0.3px;
+  white-space: nowrap;
 }
 
 .brand-sub {
-  font-size: 8.5px;
+  font-size: 8px;
   font-weight: 700;
   color: #374151;
-  letter-spacing: 1.6px;
+  letter-spacing: 0.9px;
   margin-top: 2px;
+  white-space: nowrap;
 }
 
 /* ================================
@@ -1254,7 +1256,7 @@ body {
 }
 
 .cert-brand-name {
-  font-size: 16px;
+  font-size: 13px;
   font-weight: 700;
   color: var(--brand-blue);
   line-height: 1.05;
@@ -1329,10 +1331,12 @@ body {
 
 .cert-co-brand {
   margin-top: 3px;
-  font-size: 10.5px;
+  font-size: 8px;
   display: flex;
   align-items: center;
-  gap: 5px;
+  justify-content: center;
+  gap: 4px;
+  flex-wrap: wrap;
 }
 
 .co-left {

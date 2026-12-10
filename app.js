@@ -109,7 +109,7 @@
     els.bottomNav.classList.add('hidden');
     els.assistantFab.classList.add('hidden');
     els.assistantPopup.classList.add('hidden');
-    document.title = 'Branding | Loading';
+    document.title = 'Infosys Springboard | Loading';
     setThemeColor('#07133a');
 
     sequenceTimers.push(
@@ -117,7 +117,7 @@
         els.skeleton.classList.add('hidden');
         els.navReveal.classList.remove('hidden');
         els.bottomNav.classList.remove('hidden');
-        document.title = 'Branding Portal';
+        document.title = 'Infosys Springboard Portal';
         setThemeColor('#ffffff');
       }, 950)
     );
@@ -126,7 +126,7 @@
       setTimeout(() => {
         els.navReveal.classList.add('hidden');
         els.assistantSplash.classList.remove('hidden');
-        document.title = 'Toc | Branding';
+        document.title = 'Toc | Infosys Springboard';
       }, 1500)
     );
 
@@ -134,7 +134,7 @@
       setTimeout(() => {
         els.assistantSplash.classList.add('hidden');
         els.prehydrate.classList.remove('hidden');
-        document.title = 'Git & GitHub: Working with Git Repositories | Branding';
+        document.title = 'Git & GitHub: Working with Git Repositories | Infosys Springboard';
       }, 2150)
     );
 
@@ -194,7 +194,7 @@
       'BT',
       '/F1 20 Tf',
       '140 720 Td',
-      '(Branding - Course Completion Certificate) Tj',
+      '(Infosys Springboard - Course Completion Certificate) Tj',
       '/F1 12 Tf',
       '0 -40 Td',
       '(This sample certificate is awarded to: Sample Learner) Tj',
